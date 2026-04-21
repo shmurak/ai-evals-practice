@@ -1,0 +1,19 @@
+# datasets
+data/
+dataset/
+datasets/
+**/data/
+**/dataset/
+**/datasets/
+
+# jupyter / python clutter
+.ipynb_checkpoints/
+__pycache__/
+
+# secrets / local config
+.env
+*.env
+
+# os clutter
+Thumbs.db
+.DS_Store
